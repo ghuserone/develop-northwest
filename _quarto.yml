@@ -1,0 +1,49 @@
+title: "Transforming the Northwest Frontier: Development Discourse in Republican China through Computational Analysis of the Historical Press"
+project:
+  output-dir: outputs
+lang: en-GB
+number-sections: true
+link-citations: true
+reference-section-title: References
+csl: _styles/hssc.csl
+bibliography:
+  - citebib.json
+  - citecn.json
+filters:
+  - switch-quotes
+  - abstract-keywords
+execute:
+  cache: true
+  freeze: auto
+  echo: false
+  warning: false
+fig-dpi: 300
+
+format:
+  docx:
+    reference-doc: _styles/custom.docx
+
+  html:
+    date: 2025-12-12
+    date-modified: today
+    toc: true
+    shift-heading-level-by: 1
+    title-block-style: manuscript
+    title-block-banner: true
+    link-external-icon: true
+    link-external-newwindow: true
+    lightbox: true
+    html-math-method: katex
+    # embed-resources: true
+
+  pdf:
+    pdf-engine: xelatex
+    indent: true
+    papersize: a4
+    fontsize: 12pt
+    mainfont: Minion Pro
+    monofont: JetBrains Mono
+    CJKmainfont: Noto Serif CJK SC
+    CJKoptions:
+      - ItalicFont=KaiTi
+    geometry: [margin=2.5cm]

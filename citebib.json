@@ -1,0 +1,3712 @@
+[
+  {
+    "id": "abraham2024",
+    "author": [
+      {
+        "family": "Abraham",
+        "given": "Anna"
+      },
+      {
+        "family": "Mardones-Segovia",
+        "given": "Constanza"
+      },
+      {
+        "family": "Sarles-Whittlesey",
+        "given": "Heidi"
+      },
+      {
+        "family": "Cohen",
+        "given": "Allan S."
+      }
+    ],
+    "container-title": "Psychology of Aesthetics, Creativity, and the Arts",
+    "container-title-short": "Psychol. Aesthet. Creat. Arts",
+    "DOI": "10.1037/aca0000677",
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          12,
+          30
+        ]
+      ]
+    },
+    "title": "Themes and trends in creativity research between 1894 and 2022: a topic modeling approach",
+    "title-short": "Themes and trends in creativity research between 1894 and 2022",
+    "type": "article-journal"
+  },
+  {
+    "id": "anderson2006",
+    "author": [
+      {
+        "family": "Anderson",
+        "given": "Benedict"
+      }
+    ],
+    "edition": "Revised Edition",
+    "issued": {
+      "date-parts": [
+        [
+          "2006"
+        ]
+      ]
+    },
+    "publisher": "Verso",
+    "publisher-place": "London",
+    "title": "Imagined communities: reflections on the origin and spread of nationalism",
+    "title-short": "Imagined communities",
+    "type": "book"
+  },
+  {
+    "id": "armand2023",
+    "accessed": {
+      "date-parts": [
+        [
+          "2024",
+          7,
+          3
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Armand",
+        "given": "Cécile"
+      },
+      {
+        "family": "Henriot",
+        "given": "Christian"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          9,
+          4
+        ]
+      ]
+    },
+    "title": "Beyond digital humanities thinking computationally: a position paper",
+    "title-short": "Beyond digital humanities thinking computationally",
+    "type": "article",
+    "URL": "https://shs.hal.science/halshs-04194570"
+  },
+  {
+    "id": "assael2022",
+    "author": [
+      {
+        "family": "Assael",
+        "given": "Yannis"
+      },
+      {
+        "family": "Sommerschield",
+        "given": "Thea"
+      },
+      {
+        "family": "Shillingford",
+        "given": "Brendan"
+      },
+      {
+        "family": "Bordbar",
+        "given": "Mahyar"
+      },
+      {
+        "family": "Pavlopoulos",
+        "given": "John"
+      },
+      {
+        "family": "Chatzipanagiotou",
+        "given": "Marita"
+      },
+      {
+        "family": "Androutsopoulos",
+        "given": "Ion"
+      },
+      {
+        "family": "Prag",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Freitas",
+        "given": "Nando",
+        "non-dropping-particle": "de"
+      }
+    ],
+    "container-title": "Nature",
+    "DOI": "10.1038/s41586-022-04448-z",
+    "issue": "7900",
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          3
+        ]
+      ]
+    },
+    "page": "280–283",
+    "title": "Restoring and attributing ancient texts using deep neural networks",
+    "type": "article-journal",
+    "volume": "603"
+  },
+  {
+    "id": "baker2024",
+    "author": [
+      {
+        "family": "Baker",
+        "given": "Mark"
+      }
+    ],
+    "container-title": "Modern China",
+    "container-title-short": "Mod. China",
+    "DOI": "10.1177/00977004231203897",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          5,
+          1
+        ]
+      ]
+    },
+    "page": "302–334",
+    "title": "Energy, labor, and Soviet aid: China’s Northwest Highway, 1937–1941",
+    "title-short": "Energy, labor, and Soviet aid",
+    "type": "article-journal",
+    "volume": "50"
+  },
+  {
+    "id": "beelen2025",
+    "author": [
+      {
+        "family": "Beelen",
+        "given": "Kaspar"
+      },
+      {
+        "family": "Lawrence",
+        "given": "Jon"
+      },
+      {
+        "family": "McDonough",
+        "given": "Katherine"
+      },
+      {
+        "family": "Wilson",
+        "given": "Daniel C.S."
+      }
+    ],
+    "container-title": "Computational Humanities Research",
+    "container-title-short": "Comput. Humanit. Res.",
+    "DOI": "10.1017/chr.2025.10007",
+    "issued": {
+      "date-parts": [
+        [
+          "2025"
+        ]
+      ]
+    },
+    "page": "e8",
+    "title": "Whose news? Critical methods for assessing bias in large historical datasets",
+    "title-short": "Whose news?",
+    "type": "article-journal",
+    "volume": "1"
+  },
+  {
+    "id": "benoit2020",
+    "author": [
+      {
+        "family": "Benoit",
+        "given": "Ken"
+      }
+    ],
+    "container-title": "The SAGE handbook of research methods in political science and international relations",
+    "DOI": "10.4135/9781526486387.n29",
+    "editor": [
+      {
+        "family": "Curini",
+        "given": "Luigi"
+      },
+      {
+        "family": "Franzese",
+        "given": "Robert"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2020"
+        ]
+      ]
+    },
+    "number-of-volumes": "2",
+    "page": "461–497",
+    "publisher": "SAGE Publications",
+    "publisher-place": "London",
+    "title": "Text as data: an overview",
+    "title-short": "Text as data",
+    "type": "chapter",
+    "volume": "1"
+  },
+  {
+    "id": "bianjiang1936",
+    "container-title": "邊疆",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          "1936"
+        ]
+      ]
+    },
+    "page": "1–2",
+    "title": "發刊詞",
+    "type": "article-journal",
+    "volume": "1"
+  },
+  {
+    "id": "blei2003",
+    "author": [
+      {
+        "family": "Blei",
+        "given": "David M."
+      },
+      {
+        "family": "Ng",
+        "given": "Andrew Y."
+      },
+      {
+        "family": "Jordan",
+        "given": "Michael I."
+      }
+    ],
+    "container-title": "Journal of Machine Learning Research",
+    "container-title-short": "J. Mach. Learn. Res.",
+    "issue": "Jan",
+    "issued": {
+      "date-parts": [
+        [
+          "2003"
+        ]
+      ]
+    },
+    "page": "993–1022",
+    "title": "Latent Dirichlet allocation",
+    "type": "article-journal",
+    "volume": "3"
+  },
+  {
+    "id": "blei2012",
+    "author": [
+      {
+        "family": "Blei",
+        "given": "David M."
+      }
+    ],
+    "container-title": "Communications of the ACM",
+    "container-title-short": "Commun. ACM",
+    "DOI": "10.1145/2133806.2133826",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          "2012",
+          4
+        ]
+      ]
+    },
+    "page": "77–84",
+    "title": "Probabilistic topic models",
+    "type": "article-journal",
+    "volume": "55"
+  },
+  {
+    "id": "blouin2023",
+    "accessed": {
+      "date-parts": [
+        [
+          "2024",
+          11,
+          16
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Blouin",
+        "given": "Baptiste"
+      },
+      {
+        "family": "Huang",
+        "given": "Hen-Hsen"
+      },
+      {
+        "family": "Henriot",
+        "given": "Christian"
+      },
+      {
+        "family": "Armand",
+        "given": "Cécile"
+      }
+    ],
+    "container-title": "Proceedings of the joint 3rd international conference on natural language processing for digital humanities and 8th international workshop on computational linguistics for uralic languages",
+    "event-title": "NLP4DH-IWCLUL 2023",
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          12
+        ]
+      ]
+    },
+    "page": "92–101",
+    "publisher": "Association for Computational Linguistics",
+    "publisher-place": "Tokyo",
+    "title": "Unlocking transitional Chinese: word segmentation in modern historical texts",
+    "title-short": "Unlocking transitional Chinese",
+    "type": "paper-conference",
+    "URL": "https://aclanthology.org/2023.nlp4dh-1.11"
+  },
+  {
+    "id": "cheek2015",
+    "author": [
+      {
+        "family": "Cheek",
+        "given": "Timothy"
+      }
+    ],
+    "DOI": "10.1017/CBO9781139108874",
+    "issued": {
+      "date-parts": [
+        [
+          "2015"
+        ]
+      ]
+    },
+    "publisher": "Cambridge University Press",
+    "publisher-place": "Cambridge",
+    "title": "The intellectual in modern Chinese history",
+    "type": "book"
+  },
+  {
+    "id": "chen2025",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Bowei"
+      },
+      {
+        "family": "Anker",
+        "given": "Thomas Boysen"
+      },
+      {
+        "family": "Liang",
+        "given": "Xiaoning"
+      }
+    ],
+    "container-title": "Tourism Management",
+    "container-title-short": "Tour. Manag.",
+    "DOI": "10.1016/j.tourman.2024.105067",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          4,
+          1
+        ]
+      ]
+    },
+    "page": "105067",
+    "title": "Business continuity management in the sharing economy: insights from Airbnb online reviews",
+    "title-short": "Business continuity management in the sharing economy",
+    "type": "article-journal",
+    "volume": "107"
+  },
+  {
+    "id": "chen2025c",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Yuqi"
+      },
+      {
+        "family": "Shang",
+        "given": "Wenyi"
+      },
+      {
+        "family": "Wang",
+        "given": "Hongsu"
+      },
+      {
+        "family": "Zhang",
+        "given": "Sophia"
+      },
+      {
+        "family": "Bol",
+        "given": "Peter K."
+      }
+    ],
+    "container-title": "International Journal of Geographical Information Science",
+    "container-title-short": "Int. J. Geogr. Inf. Sci.",
+    "DOI": "10.1080/13658816.2025.2491711",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          4,
+          24
+        ]
+      ]
+    },
+    "page": "1–27",
+    "title": "Geocoding the past world: unearthing coordinates of early China from texts using generative AI",
+    "title-short": "Geocoding the past world",
+    "type": "article-journal"
+  },
+  {
+    "id": "chen2025d",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Li"
+      },
+      {
+        "family": "Mankad",
+        "given": "Shawn"
+      }
+    ],
+    "container-title": "Management Science",
+    "container-title-short": "Manage. Sci.",
+    "DOI": "10.1287/mnsc.2022.00261",
+    "issue": "7",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          7
+        ]
+      ]
+    },
+    "page": "5767–5787",
+    "title": "A structural topic and sentiment-discourse model for text analysis",
+    "type": "article-journal",
+    "volume": "71"
+  },
+  {
+    "id": "chenglin2007",
+    "author": [
+      {
+        "literal": "程霖"
+      },
+      {
+        "literal": "王昉"
+      },
+      {
+        "literal": "张薇"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          6
+        ]
+      ]
+    },
+    "publisher": "上海人民出版社",
+    "publisher-place": "上海",
+    "title": "中国近代开发西部的思想与政策研究",
+    "type": "book"
+  },
+  {
+    "id": "chgis2012",
+    "author": [
+      {
+        "family": "CHGIS",
+        "given": ""
+      }
+    ],
+    "DOI": "10.7910/DVN/M7WEFY",
+    "issued": {
+      "date-parts": [
+        [
+          "2012",
+          3
+        ]
+      ]
+    },
+    "publisher": "Harvard Dataverse",
+    "title": "CHGIS V5 shapefiles",
+    "type": "dataset"
+  },
+  {
+    "id": "chiu2025",
+    "archive_location": "Sage UK: London, England",
+    "author": [
+      {
+        "family": "Chiu",
+        "given": "Shih-Hung"
+      },
+      {
+        "family": "Han",
+        "given": "Tianyu"
+      },
+      {
+        "family": "Post",
+        "given": "Alison E"
+      },
+      {
+        "family": "Ratan",
+        "given": "Ishana"
+      },
+      {
+        "family": "Soga",
+        "given": "Kenichi"
+      }
+    ],
+    "container-title": "Environment and Planning B: Urban Analytics and City Science",
+    "container-title-short": "Environ. Plann. B: Urban Anal. City Sci.",
+    "DOI": "10.1177/23998083241311039",
+    "issue": "8",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          10
+        ]
+      ]
+    },
+    "page": "1796–1813",
+    "title": "Studying tech adoption with “text-as-data”: opportunities, pitfalls, and complementarities in the case of transportation",
+    "title-short": "Studying tech adoption with “text-as-data”",
+    "type": "article-journal",
+    "volume": "52"
+  },
+  {
+    "id": "chow2024",
+    "accessed": {
+      "date-parts": [
+        [
+          "2024",
+          10,
+          21
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Chow",
+        "given": "Eric H. C."
+      }
+    ],
+    "container-title": "The Digital Orientalist",
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          4,
+          5
+        ]
+      ]
+    },
+    "title": "An experiment with Gemini Pro LLM for Chinese OCR and metadata extraction",
+    "type": "post-weblog",
+    "URL": "https://digitalorientalist.com/2024/04/05/an-experiment-with-gemini-pro-llm-for-chinese-ocr-and-metadata-extraction"
+  },
+  {
+    "id": "cordier2016",
+    "author": [
+      {
+        "family": "Cordier",
+        "given": "Bruno De"
+      }
+    ],
+    "container-title": "Central Asian Affairs",
+    "container-title-short": "Cent. Asian Aff.",
+    "DOI": "10.1163/22142290-00301003",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          "2016"
+        ]
+      ]
+    },
+    "page": "49–76",
+    "title": "International aid, frontier securitization, and social engineering: Soviet–Xinjiang development cooperation during the governorate of Sheng Shicai (1933–1944)",
+    "title-short": "International aid, frontier securitization, and social engineering",
+    "type": "article-journal",
+    "volume": "3"
+  },
+  {
+    "id": "cui2025",
+    "author": [
+      {
+        "family": "Cui",
+        "given": "Nan"
+      },
+      {
+        "family": "Malleson",
+        "given": "Nick"
+      },
+      {
+        "family": "Houlden",
+        "given": "Vikki"
+      },
+      {
+        "family": "Yan",
+        "given": "Yingwei"
+      },
+      {
+        "family": "Comber",
+        "given": "Alexis"
+      }
+    ],
+    "container-title": "Cities",
+    "DOI": "10.1016/j.cities.2024.105601",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          2
+        ]
+      ]
+    },
+    "page": "105601",
+    "title": "Using Twitter to understand spatial-temporal changes in urban green space topics based on structural topic modelling",
+    "type": "article-journal",
+    "volume": "157"
+  },
+  {
+    "id": "dagongbao1932",
+    "container-title": "大公報",
+    "issued": {
+      "date-parts": [
+        [
+          "1932",
+          4,
+          26
+        ]
+      ]
+    },
+    "page": "2",
+    "title": "論西北建設",
+    "type": "article-newspaper"
+  },
+  {
+    "id": "debnath2020",
+    "author": [
+      {
+        "family": "Debnath",
+        "given": "Ramit"
+      },
+      {
+        "family": "Darby",
+        "given": "Sarah"
+      },
+      {
+        "family": "Bardhan",
+        "given": "Ronita"
+      },
+      {
+        "family": "Mohaddes",
+        "given": "Kamiar"
+      },
+      {
+        "family": "Sunikka-Blank",
+        "given": "Minna"
+      }
+    ],
+    "container-title": "Energy Research & Social Science",
+    "container-title-short": "Energy Res. Social Sci.",
+    "DOI": "10.1016/j.erss.2020.101704",
+    "issued": {
+      "date-parts": [
+        [
+          "2020",
+          11
+        ]
+      ]
+    },
+    "page": "101704",
+    "title": "Grounded reality meets machine learning: a deep-narrative analysis framework for energy policy research",
+    "title-short": "Grounded reality meets machine learning",
+    "type": "article-journal",
+    "volume": "69"
+  },
+  {
+    "id": "dikotter2015",
+    "author": [
+      {
+        "family": "Dikötter",
+        "given": "Frank"
+      }
+    ],
+    "edition": "Fully revised and expanded second edition",
+    "issued": {
+      "date-parts": [
+        [
+          "2015"
+        ]
+      ]
+    },
+    "publisher": "Oxford University Press",
+    "publisher-place": "New York",
+    "title": "The discourse of race in modern China",
+    "type": "book"
+  },
+  {
+    "id": "dimaggio2013",
+    "author": [
+      {
+        "family": "DiMaggio",
+        "given": "Paul"
+      },
+      {
+        "family": "Nag",
+        "given": "Manish"
+      },
+      {
+        "family": "Blei",
+        "given": "David"
+      }
+    ],
+    "container-title": "Poetics",
+    "DOI": "10.1016/j.poetic.2013.08.004",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          "2013",
+          12,
+          1
+        ]
+      ]
+    },
+    "page": "570–606",
+    "title": "Exploiting affinities between topic modeling and the sociological perspective on culture: application to newspaper coverage of U.S. government arts funding",
+    "title-short": "Exploiting affinities between topic modeling and the sociological perspective on culture",
+    "type": "article-journal",
+    "volume": "41"
+  },
+  {
+    "id": "dongzhaoxiang1998",
+    "editor": [
+      {
+        "literal": "董兆祥"
+      },
+      {
+        "literal": "满达人"
+      },
+      {
+        "literal": "魏世恩"
+      },
+      {
+        "literal": "郭志仪"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1998"
+        ]
+      ]
+    },
+    "publisher": "经济科学出版社",
+    "publisher-place": "北京",
+    "title": "西北开发史料选辑（1930–1947）",
+    "title-short": "西北开发史料选辑",
+    "type": "book"
+  },
+  {
+    "id": "eberle2024",
+    "author": [
+      {
+        "family": "Eberle",
+        "given": "Oliver"
+      },
+      {
+        "family": "Büttner",
+        "given": "Jochen"
+      },
+      {
+        "family": "Hajj",
+        "given": "Hassan",
+        "non-dropping-particle": "el-"
+      },
+      {
+        "family": "Montavon",
+        "given": "Grégoire"
+      },
+      {
+        "family": "Müller",
+        "given": "Klaus-Robert"
+      },
+      {
+        "family": "Valleriani",
+        "given": "Matteo"
+      }
+    ],
+    "container-title": "Science Advances",
+    "container-title-short": "Sci. Adv.",
+    "DOI": "10.1126/sciadv.adj1719",
+    "issue": "43",
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          10,
+          25
+        ]
+      ]
+    },
+    "page": "eadj1719",
+    "title": "Historical insights at scale: a corpus-wide machine learning analysis of early modern astronomic tables",
+    "title-short": "Historical insights at scale",
+    "type": "article-journal",
+    "volume": "10"
+  },
+  {
+    "id": "elliott2014",
+    "author": [
+      {
+        "family": "Elliott",
+        "given": "Mark"
+      }
+    ],
+    "container-title": "Frontiers of History in China",
+    "container-title-short": "Front. Hist. China",
+    "DOI": "10.3868/s020-003-014-0025-1",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          "2014",
+          9,
+          23
+        ]
+      ]
+    },
+    "page": "336–360",
+    "title": "Frontier stories: periphery as center in Qing history",
+    "title-short": "Frontier stories",
+    "type": "article-journal",
+    "volume": "9"
+  },
+  {
+    "id": "fairbank1968a",
+    "author": [
+      {
+        "family": "Fairbank",
+        "given": "John King"
+      }
+    ],
+    "container-title": "The Chinese world order: traditional China’s foreign relations",
+    "DOI": "10.4159/harvard.9780674333482.c3",
+    "editor": [
+      {
+        "family": "Fairbank",
+        "given": "John King"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1968"
+        ]
+      ]
+    },
+    "page": "1–19",
+    "publisher": "Harvard University Press",
+    "publisher-place": "Cambridge, MA",
+    "title": "A preliminary framework",
+    "type": "chapter"
+  },
+  {
+    "id": "filimonov2025",
+    "accessed": {
+      "date-parts": [
+        [
+          "2025",
+          4,
+          2
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Filimonov",
+        "given": "Sergey"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          1,
+          15
+        ]
+      ]
+    },
+    "title": "Ingesting millions of PDFs and why Gemini 2.0 changes everything",
+    "type": "post-weblog",
+    "URL": "https://www.sergey.fyi/articles/gemini-flash-2"
+  },
+  {
+    "id": "fogel1974",
+    "author": [
+      {
+        "family": "Fogel",
+        "given": "Robert William"
+      },
+      {
+        "family": "Engerman",
+        "given": "Stanley L."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1974"
+        ]
+      ]
+    },
+    "publisher": "Little Brown",
+    "publisher-place": "New York",
+    "title": "Time on the cross: the economics of American negro slavery",
+    "title-short": "Time on the cross",
+    "type": "book"
+  },
+  {
+    "id": "forbes1986",
+    "author": [
+      {
+        "family": "Forbes",
+        "given": "Andrew D. W."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1986"
+        ]
+      ]
+    },
+    "publisher": "Cambridge University Press",
+    "publisher-place": "Cambridge",
+    "title": "Warlords and Muslims in Chinese Central Asia: a political history of Republican Sinkiang 1911–1949",
+    "title-short": "Warlords and Muslims in Chinese Central Asia",
+    "type": "book"
+  },
+  {
+    "id": "gavris2024",
+    "author": [
+      {
+        "family": "Gavriș",
+        "given": "Alexandru"
+      },
+      {
+        "family": "Popescu",
+        "given": "Claudia"
+      }
+    ],
+    "container-title": "Journal of Cleaner Production",
+    "container-title-short": "J. Cleaner Prod.",
+    "DOI": "10.1016/j.jclepro.2024.143870",
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          11
+        ]
+      ]
+    },
+    "page": "143870",
+    "title": "Encounters of hesitant politics and an unwavering energy transition. Media reflections in Romania",
+    "type": "article-journal",
+    "volume": "478"
+  },
+  {
+    "id": "geminiteam2024",
+    "author": [
+      {
+        "literal": "Gemini Team"
+      }
+    ],
+    "DOI": "10.48550/arXiv.2403.05530",
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          12,
+          16
+        ]
+      ]
+    },
+    "title": "Gemini 1.5: unlocking multimodal understanding across millions of tokens of context",
+    "title-short": "Gemini 1.5",
+    "type": "article"
+  },
+  {
+    "id": "gentzkow2019",
+    "author": [
+      {
+        "family": "Gentzkow",
+        "given": "Matthew"
+      },
+      {
+        "family": "Kelly",
+        "given": "Bryan"
+      },
+      {
+        "family": "Taddy",
+        "given": "Matt"
+      }
+    ],
+    "container-title": "Journal of Economic Literature",
+    "container-title-short": "J. Econ. Lit.",
+    "DOI": "10.1257/jel.20181020",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          "2019",
+          9
+        ]
+      ]
+    },
+    "page": "535–574",
+    "title": "Text as data",
+    "type": "article-journal",
+    "volume": "57"
+  },
+  {
+    "id": "gezhaoguang2011",
+    "author": [
+      {
+        "literal": "葛兆光"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011"
+        ]
+      ]
+    },
+    "publisher": "中华书局",
+    "publisher-place": "北京",
+    "title": "宅兹中国：重建有关「中国」的历史论述",
+    "title-short": "宅兹中国",
+    "type": "book"
+  },
+  {
+    "id": "gilkison2024",
+    "author": [
+      {
+        "family": "Gilkison",
+        "given": "Aaron"
+      },
+      {
+        "family": "Kurzynski",
+        "given": "Maciej"
+      }
+    ],
+    "container-title": "Journal of Cultural Analytics",
+    "container-title-short": "J. Cult. Anal.",
+    "DOI": "10.22148/001c.115481",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          5,
+          1
+        ]
+      ]
+    },
+    "title": "Vectors of violence: legitimation and distribution of state power in the <i>People’s Liberation Army Daily</i> (<i>Jiefangjun Bao</i>), 1956–1989",
+    "title-short": "Vectors of violence",
+    "type": "article-journal",
+    "volume": "9"
+  },
+  {
+    "id": "greitens2020",
+    "author": [
+      {
+        "family": "Greitens",
+        "given": "Sheena Chestnut"
+      },
+      {
+        "family": "Truex",
+        "given": "Rory"
+      }
+    ],
+    "container-title": "The China Quarterly",
+    "container-title-short": "China Q.",
+    "DOI": "10.1017/S0305741019000365",
+    "issued": {
+      "date-parts": [
+        [
+          "2020",
+          6
+        ]
+      ]
+    },
+    "page": "349–375",
+    "title": "Repressive experiences among China scholars: new evidence from survey data",
+    "title-short": "Repressive experiences among China scholars",
+    "type": "article-journal",
+    "volume": "242"
+  },
+  {
+    "id": "grimmer2013",
+    "author": [
+      {
+        "family": "Grimmer",
+        "given": "Justin"
+      },
+      {
+        "family": "Stewart",
+        "given": "Brandon M."
+      }
+    ],
+    "container-title": "Political Analysis",
+    "container-title-short": "Polit. Anal.",
+    "DOI": "10.1093/pan/mps028",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          "2013",
+          7
+        ]
+      ]
+    },
+    "page": "267–297",
+    "title": "Text as data: the promise and pitfalls of automatic content analysis methods for political texts",
+    "title-short": "Text as data",
+    "type": "article-journal",
+    "volume": "21"
+  },
+  {
+    "id": "grimmer2021",
+    "author": [
+      {
+        "family": "Grimmer",
+        "given": "Justin"
+      },
+      {
+        "family": "Roberts",
+        "given": "Margaret E."
+      },
+      {
+        "family": "Stewart",
+        "given": "Brandon M."
+      }
+    ],
+    "container-title": "Annual Review of Political Science",
+    "container-title-short": "Annu. Rev. Polit. Sci.",
+    "DOI": "10.1146/annurev-polisci-053119-015921",
+    "issued": {
+      "date-parts": [
+        [
+          "2021",
+          5,
+          11
+        ]
+      ]
+    },
+    "page": "395–419",
+    "title": "Machine learning for social science: an agnostic approach",
+    "title-short": "Machine learning for social science",
+    "type": "article-journal",
+    "volume": "24"
+  },
+  {
+    "id": "grimmer2022",
+    "author": [
+      {
+        "family": "Grimmer",
+        "given": "Justin"
+      },
+      {
+        "family": "Roberts",
+        "given": "Margaret E."
+      },
+      {
+        "family": "Stewart",
+        "given": "Brandon M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2022"
+        ]
+      ]
+    },
+    "publisher": "Princeton University Press",
+    "publisher-place": "Princeton",
+    "title": "Text as data: a new framework for machine learning and the social sciences",
+    "title-short": "Text as data",
+    "type": "book"
+  },
+  {
+    "id": "grootendorst2022",
+    "author": [
+      {
+        "family": "Grootendorst",
+        "given": "Maarten"
+      }
+    ],
+    "DOI": "10.48550/arXiv.2203.05794",
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          3,
+          11
+        ]
+      ]
+    },
+    "title": "BERTopic: neural topic modeling with a class-based TF-IDF procedure",
+    "title-short": "BERTopic",
+    "type": "article"
+  },
+  {
+    "id": "guldi2023",
+    "author": [
+      {
+        "family": "Guldi",
+        "given": "Jo"
+      }
+    ],
+    "DOI": "10.1017/9781009263016",
+    "issued": {
+      "date-parts": [
+        [
+          "2023"
+        ]
+      ]
+    },
+    "publisher": "Cambridge University Press",
+    "publisher-place": "Cambridge",
+    "title": "The dangerous art of text mining: a methodology for digital history",
+    "title-short": "The dangerous art of text mining",
+    "type": "book"
+  },
+  {
+    "id": "ho1967",
+    "author": [
+      {
+        "family": "Ho",
+        "given": "Ping-ti"
+      }
+    ],
+    "container-title": "Journal of Asian Studies",
+    "container-title-short": "J. Asian Stud.",
+    "DOI": "10.2307/2051924",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          "1967",
+          2
+        ]
+      ]
+    },
+    "page": "189–195",
+    "title": "The significance of the Ch’ing period in Chinese history",
+    "type": "article-journal",
+    "volume": "26"
+  },
+  {
+    "id": "hong2024a",
+    "author": [
+      {
+        "family": "Hong",
+        "given": "Ze"
+      },
+      {
+        "family": "Chen",
+        "given": "Yuqi"
+      }
+    ],
+    "container-title": "Humanities and Social Sciences Communications",
+    "container-title-short": "Humanit. Soc. Sci. Commun.",
+    "DOI": "10.1057/s41599-024-03164-5",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          6,
+          27
+        ]
+      ]
+    },
+    "page": "840",
+    "title": "Persuading the emperors: a quantitative historical analysis of political rhetoric in traditional China",
+    "title-short": "Persuading the emperors",
+    "type": "article-journal",
+    "volume": "11"
+  },
+  {
+    "id": "hou2025",
+    "author": [
+      {
+        "family": "Hou",
+        "given": "Yuxin"
+      },
+      {
+        "family": "Huang",
+        "given": "Junming"
+      }
+    ],
+    "container-title": "Chinese Journal of Sociology",
+    "container-title-short": "Chin. J. Sociol.",
+    "DOI": "10.1177/2057150X241306780",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          1
+        ]
+      ]
+    },
+    "page": "121–157",
+    "title": "Natural language processing for social science research: a comprehensive review",
+    "title-short": "Natural language processing for social science research",
+    "type": "article-journal",
+    "volume": "11"
+  },
+  {
+    "id": "hujun2020",
+    "author": [
+      {
+        "literal": "胡君"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2020",
+          6
+        ]
+      ]
+    },
+    "publisher": "中国社会科学出版社",
+    "publisher-place": "北京",
+    "title": "20世纪三四十年代西北开发中的高等教育问题",
+    "type": "book"
+  },
+  {
+    "id": "husizhen1985",
+    "author": [
+      {
+        "literal": "胡斯振"
+      }
+    ],
+    "container-title": "西北民族大学学报 (哲学社会科学版)",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          "1985"
+        ]
+      ]
+    },
+    "page": "26–34, 25",
+    "title": "西北学刍议",
+    "type": "article-journal"
+  },
+  {
+    "id": "jiangjingguo2001",
+    "author": [
+      {
+        "literal": "蒋经国"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2001",
+          1
+        ]
+      ]
+    },
+    "publisher": "宁夏人民出版社",
+    "publisher-place": "银川",
+    "title": "伟大的西北",
+    "type": "book"
+  },
+  {
+    "id": "jiaxiaohui2002",
+    "author": [
+      {
+        "literal": "贾晓慧"
+      },
+      {
+        "literal": "华道云"
+      }
+    ],
+    "container-title": "西北工业大学学报 (社会科学版)",
+    "DOI": "10.3969/j.issn.1009-2447.2002.02.003",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          "2002"
+        ]
+      ]
+    },
+    "page": "7–13",
+    "title": "《大公报》与20世纪30年代西北开发",
+    "type": "article-journal"
+  },
+  {
+    "id": "kaifaxibei1934",
+    "container-title": "開發西北",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          "1934"
+        ]
+      ]
+    },
+    "page": "1–3",
+    "title": "創刊詞",
+    "type": "article-journal",
+    "volume": "1"
+  },
+  {
+    "id": "lim2025",
+    "author": [
+      {
+        "family": "Lim",
+        "given": "Jaehwan"
+      },
+      {
+        "family": "Ito",
+        "given": "Asei"
+      },
+      {
+        "family": "Zhang",
+        "given": "Hongyong"
+      }
+    ],
+    "container-title": "The Developing Economies",
+    "container-title-short": "Dev. Econ.",
+    "DOI": "10.1111/deve.12418",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          3
+        ]
+      ]
+    },
+    "page": "9–46",
+    "title": "Uncovering Xi Jinping’s policy agenda: text as data approach",
+    "title-short": "Uncovering Xi Jinping’s policy agenda",
+    "type": "article-journal",
+    "volume": "63"
+  },
+  {
+    "id": "lin2011",
+    "author": [
+      {
+        "family": "Lin",
+        "given": "Hsiao-ting"
+      }
+    ],
+    "DOI": "10.4324/9780203844977",
+    "issued": {
+      "date-parts": [
+        [
+          "2011"
+        ]
+      ]
+    },
+    "publisher": "Routledge",
+    "publisher-place": "London",
+    "title": "Modern China’s ethnic frontiers: a journey to the west",
+    "title-short": "Modern China’s ethnic frontiers",
+    "type": "book"
+  },
+  {
+    "id": "lipman1997",
+    "author": [
+      {
+        "family": "Lipman",
+        "given": "Jonathan N."
+      }
+    ],
+    "DOI": "10.6069/9780295800554",
+    "issued": {
+      "date-parts": [
+        [
+          "1997"
+        ]
+      ]
+    },
+    "publisher": "University of Washington Press",
+    "publisher-place": "Seattle",
+    "title": "Familiar strangers: a history of Muslims in Northwest China",
+    "title-short": "Familiar strangers",
+    "type": "book"
+  },
+  {
+    "id": "liuxiaoyuan2011",
+    "author": [
+      {
+        "literal": "刘晓原"
+      }
+    ],
+    "container-title": "中国当代史研究（三）",
+    "editor": [
+      {
+        "literal": "韩钢"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011",
+          8
+        ]
+      ]
+    },
+    "page": "117–136",
+    "publisher": "九州出版社",
+    "publisher-place": "北京",
+    "title": "边疆中国和1949年",
+    "translator": [
+      {
+        "literal": "胡悦晗"
+      }
+    ],
+    "type": "chapter"
+  },
+  {
+    "id": "mackinnon1997",
+    "author": [
+      {
+        "family": "Mackinnon",
+        "given": "Stephen R."
+      }
+    ],
+    "container-title": "Modern China",
+    "container-title-short": "Mod. China",
+    "DOI": "10.1177/009770049702300101",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          "1997",
+          1
+        ]
+      ]
+    },
+    "page": "3–32",
+    "title": "Toward a history of the Chinese press in the Republican period",
+    "type": "article-journal",
+    "volume": "23"
+  },
+  {
+    "id": "mancall1968",
+    "author": [
+      {
+        "family": "Mancall",
+        "given": "Mark"
+      }
+    ],
+    "container-title": "The Chinese world order: traditional China’s foreign relations",
+    "DOI": "10.4159/harvard.9780674333482.c6",
+    "editor": [
+      {
+        "family": "Fairbank",
+        "given": "John King"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1968"
+        ]
+      ]
+    },
+    "page": "63–89",
+    "publisher": "Harvard University Press",
+    "publisher-place": "Cambridge, MA",
+    "title": "The Ch’ing tribute system: an interpretive essay",
+    "title-short": "The Ch’ing tribute system",
+    "type": "chapter"
+  },
+  {
+    "id": "mann1984",
+    "author": [
+      {
+        "family": "Mann",
+        "given": "Michael"
+      }
+    ],
+    "container-title": "European Journal of Sociology",
+    "container-title-short": "Eur. J. Sociol.",
+    "DOI": "10.1017/S0003975600004239",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          "1984",
+          11
+        ]
+      ]
+    },
+    "page": "185–213",
+    "title": "The autonomous power of the state: its origins, mechanisms and results",
+    "title-short": "The autonomous power of the state",
+    "type": "article-journal",
+    "volume": "25"
+  },
+  {
+    "id": "matten2016",
+    "author": [
+      {
+        "family": "Matten",
+        "given": "Marc Andre"
+      }
+    ],
+    "DOI": "10.1163/9789004327153",
+    "issued": {
+      "date-parts": [
+        [
+          "2016"
+        ]
+      ]
+    },
+    "publisher": "Brill",
+    "publisher-place": "Leiden",
+    "title": "Imagining a postnational world: hegemony and space in modern China",
+    "title-short": "Imagining a postnational world",
+    "type": "book"
+  },
+  {
+    "id": "mennig2025",
+    "author": [
+      {
+        "family": "Mennig",
+        "given": "Philipp"
+      }
+    ],
+    "container-title": "Food Policy",
+    "DOI": "10.1016/j.foodpol.2024.102788",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          1
+        ]
+      ]
+    },
+    "page": "102788",
+    "title": "Who cares about agriculture? Analyzing German parliamentary debates on agriculture and food with structural topic modeling",
+    "title-short": "Who cares about agriculture?",
+    "type": "article-journal",
+    "volume": "130"
+  },
+  {
+    "id": "mertha2024",
+    "accessed": {
+      "date-parts": [
+        [
+          "2024",
+          12,
+          11
+        ]
+      ]
+    },
+    "editor": [
+      {
+        "family": "Mertha",
+        "given": "Andrew"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2024"
+        ]
+      ]
+    },
+    "publisher": "SAIS China Research Center",
+    "title": "Studying China in the absence of access: rediscovering a lost art",
+    "title-short": "Studying China in the absence of access",
+    "type": "document",
+    "URL": "https://scgrc.sais.jhu.edu/wp-content/uploads/2024/10/32026_JOHNS_HOPKINS.COVER_SP.pdf"
+  },
+  {
+    "id": "miller2013",
+    "author": [
+      {
+        "family": "Miller",
+        "given": "Ian Matthew"
+      }
+    ],
+    "container-title": "Poetics",
+    "DOI": "10.1016/j.poetic.2013.06.005",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          "2013",
+          12
+        ]
+      ]
+    },
+    "page": "626–649",
+    "title": "Rebellion, crime and violence in Qing China, 1722–1911: a topic modeling approach",
+    "title-short": "Rebellion, crime and violence in Qing China, 1722–1911",
+    "type": "article-journal",
+    "volume": "41"
+  },
+  {
+    "id": "milligan2019",
+    "author": [
+      {
+        "family": "Milligan",
+        "given": "Ian"
+      }
+    ],
+    "DOI": "10.1515/9780773558212",
+    "issued": {
+      "date-parts": [
+        [
+          "2019"
+        ]
+      ]
+    },
+    "publisher": "McGill-Queen’s University Press",
+    "publisher-place": "Montreal",
+    "title": "History in the age of abundance? How the web is transforming historical research",
+    "title-short": "History in the age of abundance?",
+    "type": "book"
+  },
+  {
+    "id": "mistralaiteam2025",
+    "accessed": {
+      "date-parts": [
+        [
+          "2025",
+          3,
+          18
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "Mistral AI Team"
+      }
+    ],
+    "container-title": "Mistral AI",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          3,
+          6
+        ]
+      ]
+    },
+    "title": "Mistral OCR",
+    "type": "webpage",
+    "URL": "https://mistral.ai/news/mistral-ocr"
+  },
+  {
+    "id": "mittler2004",
+    "author": [
+      {
+        "family": "Mittler",
+        "given": "Barbara"
+      }
+    ],
+    "DOI": "10.1163/9781684173884",
+    "issued": {
+      "date-parts": [
+        [
+          "2004"
+        ]
+      ]
+    },
+    "publisher": "Harvard University Asia Center",
+    "publisher-place": "Cambridge, MA",
+    "title": "A newspaper for China?: power, identity, and change in Shanghai’s news media, 1872–1912",
+    "title-short": "A newspaper for China?",
+    "type": "book"
+  },
+  {
+    "id": "morandell2025",
+    "author": [
+      {
+        "family": "Morandell",
+        "given": "Theresia"
+      },
+      {
+        "family": "Wicki",
+        "given": "Michael"
+      },
+      {
+        "family": "Kaufmann",
+        "given": "David"
+      }
+    ],
+    "container-title": "Landscape and Urban Planning",
+    "container-title-short": "Landscape Urban Plann.",
+    "DOI": "10.1016/j.landurbplan.2024.105258",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          3
+        ]
+      ]
+    },
+    "page": "105258",
+    "title": "The planning of urban–rural linkages: an automated content analysis of spatial plans adopted by European intermediate cities",
+    "title-short": "The planning of urban–rural linkages",
+    "type": "article-journal",
+    "volume": "255"
+  },
+  {
+    "id": "nelson2021",
+    "author": [
+      {
+        "family": "Nelson",
+        "given": "Laura K."
+      },
+      {
+        "family": "Burk",
+        "given": "Derek"
+      },
+      {
+        "family": "Knudsen",
+        "given": "Marcel"
+      },
+      {
+        "family": "McCall",
+        "given": "Leslie"
+      }
+    ],
+    "container-title": "Sociological Methods & Research",
+    "container-title-short": "Sociol. Methods Res.",
+    "DOI": "10.1177/0049124118769114",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          "2021",
+          2,
+          1
+        ]
+      ]
+    },
+    "page": "202–237",
+    "title": "The future of coding: a comparison of hand-coding and three types of computer-assisted text analysis methods",
+    "title-short": "The future of coding",
+    "type": "article-journal",
+    "volume": "50"
+  },
+  {
+    "id": "newby1999",
+    "author": [
+      {
+        "family": "Newby",
+        "given": "L. J."
+      }
+    ],
+    "container-title": "Modern China",
+    "container-title-short": "Mod. China",
+    "DOI": "10.1177/009770049902500403",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          "1999",
+          10
+        ]
+      ]
+    },
+    "page": "451–474",
+    "title": "The Chinese literary conquest of Xinjiang",
+    "type": "article-journal",
+    "volume": "25"
+  },
+  {
+    "id": "newman2006",
+    "author": [
+      {
+        "family": "Newman",
+        "given": "David J."
+      },
+      {
+        "family": "Block",
+        "given": "Sharon"
+      }
+    ],
+    "container-title": "Journal of the American Society for Information Science and Technology",
+    "container-title-short": "J. Am. Soc. Inf. Sci. Technol.",
+    "DOI": "10.1002/asi.20342",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          "2006"
+        ]
+      ]
+    },
+    "page": "753–767",
+    "title": "Probabilistic topic decomposition of an eighteenth-century American newspaper",
+    "type": "article-journal",
+    "volume": "57"
+  },
+  {
+    "id": "nianying2019",
+    "author": [
+      {
+        "literal": "年颖"
+      },
+      {
+        "literal": "林铁"
+      }
+    ],
+    "container-title": "湖南师范大学社会科学学报",
+    "DOI": "10.19503/j.cnki.1000-2529.2019.02.012",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          "2019"
+        ]
+      ]
+    },
+    "page": "96–101",
+    "title": "20世纪30年代西北游记中的空间建构与政治认同",
+    "type": "article-journal",
+    "volume": "48"
+  },
+  {
+    "id": "nixiying1936",
+    "author": [
+      {
+        "literal": "倪錫英"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1936"
+        ]
+      ]
+    },
+    "publisher": "中華書局",
+    "publisher-place": "上海",
+    "title": "西京",
+    "type": "book"
+  },
+  {
+    "id": "northrop2022",
+    "accessed": {
+      "date-parts": [
+        [
+          "2024",
+          12,
+          29
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Northrop",
+        "given": "Katrina"
+      }
+    ],
+    "container-title": "The Wire China",
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          1,
+          16
+        ]
+      ]
+    },
+    "title": "Open source",
+    "type": "webpage",
+    "URL": "https://www.thewirechina.com/2022/01/16/open-source"
+  },
+  {
+    "id": "paine1996",
+    "author": [
+      {
+        "family": "Paine",
+        "given": "S. C. M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1996"
+        ]
+      ]
+    },
+    "publisher": "M.E. Sharpe",
+    "publisher-place": "Armonk",
+    "title": "Imperial rivals: China, Russia, and their disputed frontier",
+    "title-short": "Imperial rivals",
+    "type": "book"
+  },
+  {
+    "id": "pelzer2025",
+    "author": [
+      {
+        "family": "Pelzer",
+        "given": "Thorben"
+      }
+    ],
+    "container-title": "Twentieth-Century China",
+    "container-title-short": "Twent.-Century China",
+    "DOI": "10.1353/tcc.2025.a950426",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          "2025"
+        ]
+      ]
+    },
+    "page": "25–55",
+    "title": "Engineers on the move: elite geographic mobility in Republican China",
+    "title-short": "Engineers on the move",
+    "type": "article-journal",
+    "volume": "50"
+  },
+  {
+    "id": "piaoya1932",
+    "author": [
+      {
+        "literal": "漂崖"
+      }
+    ],
+    "container-title": "出路旬刊",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          "1932"
+        ]
+      ]
+    },
+    "page": "6–9",
+    "title": "西北開發運動的新展開",
+    "type": "article-journal",
+    "volume": "1"
+  },
+  {
+    "id": "poznanski2025",
+    "author": [
+      {
+        "family": "Poznanski",
+        "given": "Jake"
+      },
+      {
+        "family": "Borchardt",
+        "given": "Jon"
+      },
+      {
+        "family": "Dunkelberger",
+        "given": "Jason"
+      },
+      {
+        "family": "Huff",
+        "given": "Regan"
+      },
+      {
+        "family": "Lin",
+        "given": "Daniel"
+      },
+      {
+        "family": "Rangapur",
+        "given": "Aman"
+      },
+      {
+        "family": "Wilhelm",
+        "given": "Christopher"
+      },
+      {
+        "family": "Lo",
+        "given": "Kyle"
+      },
+      {
+        "family": "Soldaini",
+        "given": "Luca"
+      }
+    ],
+    "DOI": "10.48550/arXiv.2502.18443",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          2,
+          25
+        ]
+      ]
+    },
+    "title": "olmOCR: unlocking trillions of tokens in PDFs with vision language models",
+    "title-short": "olmOCR",
+    "type": "article"
+  },
+  {
+    "id": "qinggaozong1935",
+    "editor": [
+      {
+        "literal": "清高宗"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1935",
+          9
+        ]
+      ]
+    },
+    "original-date": {
+      "date-parts": [
+        [
+          "1787"
+        ]
+      ]
+    },
+    "publisher": "商務印書館",
+    "publisher-place": "上海",
+    "title": "清朝通典",
+    "type": "book"
+  },
+  {
+    "id": "radford2022",
+    "author": [
+      {
+        "family": "Radford",
+        "given": "Alec"
+      },
+      {
+        "family": "Kim",
+        "given": "Jong Wook"
+      },
+      {
+        "family": "Xu",
+        "given": "Tao"
+      },
+      {
+        "family": "Brockman",
+        "given": "Greg"
+      },
+      {
+        "family": "McLeavey",
+        "given": "Christine"
+      },
+      {
+        "family": "Sutskever",
+        "given": "Ilya"
+      }
+    ],
+    "DOI": "10.48550/arXiv.2212.04356",
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          12,
+          6
+        ]
+      ]
+    },
+    "title": "Robust speech recognition via large-scale weak supervision",
+    "type": "article"
+  },
+  {
+    "id": "ramos-henriquez2025",
+    "author": [
+      {
+        "family": "Ramos-Henriquez",
+        "given": "Jose M."
+      },
+      {
+        "family": "Morini-Marrero",
+        "given": "Sandra"
+      }
+    ],
+    "container-title": "International Journal of Contemporary Hospitality Management",
+    "container-title-short": "Int. J. Contemp. Hosp. Manag.",
+    "DOI": "10.1108/IJCHM-01-2024-0034",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          1,
+          2
+        ]
+      ]
+    },
+    "page": "161–179",
+    "title": "Airbnb customer experience in long-term stays: a structural topic model and ChatGPT-driven analysis of the reviews of remote workers",
+    "title-short": "Airbnb customer experience in long-term stays",
+    "type": "article-journal",
+    "volume": "37"
+  },
+  {
+    "id": "rcoreteam2025",
+    "author": [
+      {
+        "literal": "R Core Team"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          2,
+          28
+        ]
+      ]
+    },
+    "publisher": "R Foundation for Statistical Computing",
+    "publisher-place": "Vienna",
+    "title": "R: a language and environment for statistical computing",
+    "type": "software",
+    "URL": "https://www.R-project.org",
+    "version": "4.4.3"
+  },
+  {
+    "id": "roberts2014",
+    "author": [
+      {
+        "family": "Roberts",
+        "given": "Margaret E."
+      },
+      {
+        "family": "Stewart",
+        "given": "Brandon M."
+      },
+      {
+        "family": "Tingley",
+        "given": "Dustin"
+      },
+      {
+        "family": "Lucas",
+        "given": "Christopher"
+      },
+      {
+        "family": "Leder-Luis",
+        "given": "Jetson"
+      },
+      {
+        "family": "Gadarian",
+        "given": "Shana Kushner"
+      },
+      {
+        "family": "Albertson",
+        "given": "Bethany"
+      },
+      {
+        "family": "Rand",
+        "given": "David G."
+      }
+    ],
+    "container-title": "American Journal of Political Science",
+    "container-title-short": "Am. J. Polit. Sci.",
+    "DOI": "10.1111/ajps.12103",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          "2014"
+        ]
+      ]
+    },
+    "page": "1064–1082",
+    "title": "Structural topic models for open-ended survey responses",
+    "type": "article-journal",
+    "volume": "58"
+  },
+  {
+    "id": "roberts2016",
+    "author": [
+      {
+        "family": "Roberts",
+        "given": "Margaret E."
+      },
+      {
+        "family": "Stewart",
+        "given": "Brandon M."
+      },
+      {
+        "family": "Airoldi",
+        "given": "Edoardo M."
+      }
+    ],
+    "container-title": "Journal of the American Statistical Association",
+    "container-title-short": "J. Am. Stat. Assoc.",
+    "DOI": "10.1080/01621459.2016.1141684",
+    "issue": "515",
+    "issued": {
+      "date-parts": [
+        [
+          "2016",
+          7,
+          2
+        ]
+      ]
+    },
+    "page": "988–1003",
+    "title": "A model of text for experimentation in the social sciences",
+    "type": "article-journal",
+    "volume": "111"
+  },
+  {
+    "id": "roberts2019",
+    "author": [
+      {
+        "family": "Roberts",
+        "given": "Margaret E."
+      },
+      {
+        "family": "Stewart",
+        "given": "Brandon M."
+      },
+      {
+        "family": "Tingley",
+        "given": "Dustin"
+      }
+    ],
+    "container-title": "Journal of Statistical Software",
+    "container-title-short": "J. Stat. Softw.",
+    "DOI": "10.18637/jss.v091.i02",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          "2019",
+          10,
+          31
+        ]
+      ]
+    },
+    "page": "1–40",
+    "title": "<span class=\"nocase\">stm</span>: an R package for structural topic models",
+    "title-short": "<span class=\"nocase\">stm</span>",
+    "type": "article-journal",
+    "volume": "91"
+  },
+  {
+    "id": "rosenzweig2003",
+    "author": [
+      {
+        "family": "Rosenzweig",
+        "given": "Roy"
+      }
+    ],
+    "container-title": "The American Historical Review",
+    "container-title-short": "Am. Hist. Rev.",
+    "DOI": "10.1086/ahr/108.3.735",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          "2003",
+          6,
+          1
+        ]
+      ]
+    },
+    "page": "735–762",
+    "title": "Scarcity or abundance? Preserving the past in a digital era",
+    "title-short": "Scarcity or abundance?",
+    "type": "article-journal",
+    "volume": "108"
+  },
+  {
+    "id": "sakar2025",
+    "author": [
+      {
+        "family": "Şakar",
+        "given": "Seda"
+      },
+      {
+        "family": "Tan",
+        "given": "Sema"
+      }
+    ],
+    "container-title": "Gifted Child Quarterly",
+    "container-title-short": "Gift. Child Q.",
+    "DOI": "10.1177/00169862241285041",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          1
+        ]
+      ]
+    },
+    "page": "68–84",
+    "title": "Research topics and trends in gifted education: a structural topic model",
+    "title-short": "Research topics and trends in gifted education",
+    "type": "article-journal",
+    "volume": "69"
+  },
+  {
+    "id": "schmiedel2019",
+    "author": [
+      {
+        "family": "Schmiedel",
+        "given": "Theresa"
+      },
+      {
+        "family": "Müller",
+        "given": "Oliver"
+      },
+      {
+        "family": "Brocke",
+        "given": "Jan",
+        "non-dropping-particle": "vom"
+      }
+    ],
+    "container-title": "Organizational Research Methods",
+    "container-title-short": "Organ. Res. Methods",
+    "DOI": "10.1177/1094428118773858",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          "2019",
+          10,
+          1
+        ]
+      ]
+    },
+    "page": "941–968",
+    "title": "Topic modeling as a strategy of inquiry in organizational research: a tutorial with an application example on organizational culture",
+    "title-short": "Topic modeling as a strategy of inquiry in organizational research",
+    "type": "article-journal",
+    "volume": "22"
+  },
+  {
+    "id": "scott1998",
+    "author": [
+      {
+        "family": "Scott",
+        "given": "James C."
+      }
+    ],
+    "DOI": "10.12987/9780300128789",
+    "issued": {
+      "date-parts": [
+        [
+          "1998"
+        ]
+      ]
+    },
+    "publisher": "Yale University Press",
+    "publisher-place": "New Haven",
+    "title": "Seeing like a state: how certain schemes to improve the human condition have failed",
+    "title-short": "Seeing like a state",
+    "type": "book"
+  },
+  {
+    "id": "shangjifang2023",
+    "author": [
+      {
+        "literal": "尚季芳"
+      },
+      {
+        "literal": "丁晓东"
+      }
+    ],
+    "container-title": "中州大学学报",
+    "DOI": "10.13783/j.cnki.cn41-1275/g4.2023.03.011",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          "2023"
+        ]
+      ]
+    },
+    "page": "68–76",
+    "title": "西北国际通道的开辟与中华民族共同体意识的熔铸——以抗战时期新疆民众筑路运动为中心",
+    "title-short": "西北国际通道的开辟与中华民族共同体意识的熔铸",
+    "type": "article-journal",
+    "volume": "40"
+  },
+  {
+    "id": "shensongqiao2006",
+    "author": [
+      {
+        "literal": "沈松僑"
+      }
+    ],
+    "container-title": "臺大歷史學報",
+    "DOI": "10.6253/ntuhistory.2006.37.03",
+    "issue": "37",
+    "issued": {
+      "date-parts": [
+        [
+          "2006",
+          6
+        ]
+      ]
+    },
+    "page": "145–216",
+    "title": "江山如此多嬌——1930年代的西北旅行書寫與國族想像",
+    "title-short": "江山如此多嬌",
+    "type": "article-journal"
+  },
+  {
+    "id": "shenxiaoyun2007",
+    "author": [
+      {
+        "literal": "申晓云"
+      }
+    ],
+    "container-title": "浙江大学学报 (人文社会科学版)",
+    "DOI": "10.3785/j.issn.1008-942X.2007.05.015",
+    "issue": "5",
+    "issued": {
+      "date-parts": [
+        [
+          "2007"
+        ]
+      ]
+    },
+    "page": "104–113",
+    "title": "抗日战争时期国民政府的西北开发",
+    "type": "article-journal",
+    "volume": "37"
+  },
+  {
+    "id": "sheridan1966",
+    "author": [
+      {
+        "family": "Sheridan",
+        "given": "James E."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1966"
+        ]
+      ]
+    },
+    "publisher": "Stanford University Press",
+    "publisher-place": "Stanford",
+    "title": "Chinese warlord: the career of Feng Yü-<span class=\"nocase\">hsiang</span>",
+    "title-short": "Chinese warlord",
+    "type": "book"
+  },
+  {
+    "id": "short2018",
+    "author": [
+      {
+        "family": "Short",
+        "given": "Jeremy C."
+      },
+      {
+        "family": "McKenny",
+        "given": "Aaron F."
+      },
+      {
+        "family": "Reid",
+        "given": "Shane W."
+      }
+    ],
+    "container-title": "Annual Review of Organizational Psychology and Organizational Behavior",
+    "container-title-short": "Annu. Rev. Organ. Psychol. Organ. Behav.",
+    "DOI": "10.1146/annurev-orgpsych-032117-104622",
+    "issued": {
+      "date-parts": [
+        [
+          "2018",
+          1,
+          21
+        ]
+      ]
+    },
+    "page": "415–435",
+    "title": "More than words? Computer-aided text analysis in organizational behavior and psychology research",
+    "title-short": "More than words?",
+    "type": "article-journal",
+    "volume": "5"
+  },
+  {
+    "id": "sun2021",
+    "author": [
+      {
+        "family": "Sun",
+        "given": "Yat-sen"
+      }
+    ],
+    "DOI": "10.1007/978-981-16-0961-9",
+    "issued": {
+      "date-parts": [
+        [
+          "2021"
+        ]
+      ]
+    },
+    "publisher": "Springer",
+    "publisher-place": "Singapore",
+    "title": "The international development of China: a project to assist the readjustment of post-bellum industries",
+    "title-short": "The international development of China",
+    "type": "book"
+  },
+  {
+    "id": "tai2015a",
+    "author": [
+      {
+        "family": "Tai",
+        "given": "Jeremy"
+      }
+    ],
+    "container-title": "Twentieth-Century China",
+    "container-title-short": "Twent.-Century China",
+    "DOI": "10.1179/1521538515Z.00000000066",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          "2015",
+          10,
+          1
+        ]
+      ]
+    },
+    "page": "201–219",
+    "title": "The Northwest question: capitalism in the sands of nationalist China",
+    "title-short": "The northwest question",
+    "type": "article-journal",
+    "volume": "40"
+  },
+  {
+    "id": "tang2025",
+    "author": [
+      {
+        "family": "Tang",
+        "given": "Yi-Kun"
+      },
+      {
+        "family": "Huang",
+        "given": "Heyan"
+      },
+      {
+        "family": "Shi",
+        "given": "Xuewen"
+      },
+      {
+        "family": "Mao",
+        "given": "Xian-Ling"
+      }
+    ],
+    "container-title": "Information Processing & Management",
+    "container-title-short": "Inf. Process. Manage.",
+    "DOI": "10.1016/j.ipm.2024.103911",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          1,
+          1
+        ]
+      ]
+    },
+    "page": "103911",
+    "title": "Bridging insight gaps in topic dependency discovery with a knowledge-inspired topic model",
+    "type": "article-journal",
+    "volume": "62"
+  },
+  {
+    "id": "tianshu2007",
+    "editor": [
+      {
+        "literal": "田澍"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          3
+        ]
+      ]
+    },
+    "publisher": "中国社会科学出版社",
+    "publisher-place": "北京",
+    "title": "西北开发史研究",
+    "type": "book"
+  },
+  {
+    "id": "tighe2005",
+    "author": [
+      {
+        "family": "Tighe",
+        "given": "Justin"
+      }
+    ],
+    "DOI": "10.1163/9789047407881",
+    "issued": {
+      "date-parts": [
+        [
+          "2005"
+        ]
+      ]
+    },
+    "publisher": "Brill",
+    "publisher-place": "Leiden",
+    "title": "Constructing Suiyuan: the politics of northwestern territory and development in early twentieth-century China",
+    "title-short": "Constructing Suiyuan",
+    "type": "book"
+  },
+  {
+    "id": "tighe2009",
+    "author": [
+      {
+        "family": "Tighe",
+        "given": "Justin"
+      }
+    ],
+    "container-title": "Twentieth-Century China",
+    "container-title-short": "Twent.-Century China",
+    "DOI": "10.1179/tcc.2009.35.1.54",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          11,
+          1
+        ]
+      ]
+    },
+    "page": "54–74",
+    "title": "From borderland to heartland: the discourse of the North-West in early Republican China",
+    "title-short": "From borderland to heartland",
+    "type": "article-journal",
+    "volume": "35"
+  },
+  {
+    "id": "todorov2022",
+    "author": [
+      {
+        "family": "Todorov",
+        "given": "Konstantin"
+      },
+      {
+        "family": "Colavizza",
+        "given": "Giovanni"
+      }
+    ],
+    "DOI": "10.48550/arXiv.2202.00470",
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          1,
+          26
+        ]
+      ]
+    },
+    "title": "An assessment of the impact of OCR noise on language models",
+    "type": "article"
+  },
+  {
+    "id": "tonidandel2022",
+    "author": [
+      {
+        "family": "Tonidandel",
+        "given": "Scott"
+      },
+      {
+        "family": "Summerville",
+        "given": "Karoline M."
+      },
+      {
+        "family": "Gentry",
+        "given": "William A."
+      },
+      {
+        "family": "Young",
+        "given": "Stephen F."
+      }
+    ],
+    "container-title": "The Leadership Quarterly",
+    "container-title-short": "Leadersh. Q.",
+    "DOI": "10.1016/j.leaqua.2021.101576",
+    "issue": "5",
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          10
+        ]
+      ]
+    },
+    "page": "101576",
+    "title": "Using structural topic modeling to gain insight into challenges faced by leaders",
+    "type": "article-journal",
+    "volume": "33"
+  },
+  {
+    "id": "underwood2019",
+    "author": [
+      {
+        "family": "Underwood",
+        "given": "Ted"
+      }
+    ],
+    "DOI": "10.7208/chicago/9780226612973.001.0001",
+    "issued": {
+      "date-parts": [
+        [
+          "2019",
+          2,
+          14
+        ]
+      ]
+    },
+    "publisher": "University of Chicago Press",
+    "publisher-place": "Chicago",
+    "title": "Distant horizons: digital evidence and literary change",
+    "title-short": "Distant horizons",
+    "type": "book"
+  },
+  {
+    "id": "underwood2025",
+    "author": [
+      {
+        "family": "Underwood",
+        "given": "Ted"
+      }
+    ],
+    "container-title": "Nature Computational Science",
+    "container-title-short": "Nat. Comput. Sci.",
+    "DOI": "10.1038/s43588-025-00819-4",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          6,
+          25
+        ]
+      ]
+    },
+    "page": "1–3",
+    "title": "The impact of language models on the humanities and vice versa",
+    "type": "article-journal"
+  },
+  {
+    "id": "veg2021a",
+    "author": [
+      {
+        "family": "Veg",
+        "given": "Sebastian"
+      }
+    ],
+    "container-title": "The China Quarterly",
+    "container-title-short": "China Q.",
+    "DOI": "10.1017/S0305741021000217",
+    "issued": {
+      "date-parts": [
+        [
+          "2021",
+          6
+        ]
+      ]
+    },
+    "page": "331–353",
+    "title": "Creating public opinion, advancing knowledge, engaging in politics: the local public sphere in Chengdu, 1898–1921",
+    "title-short": "Creating public opinion, advancing knowledge, engaging in politics",
+    "type": "article-journal",
+    "volume": "246"
+  },
+  {
+    "id": "viola2020",
+    "author": [
+      {
+        "family": "Viola",
+        "given": "Lorella"
+      },
+      {
+        "family": "Verheul",
+        "given": "Jaap"
+      }
+    ],
+    "container-title": "Digital Scholarship in the Humanities",
+    "container-title-short": "Digit. Scholarsh. Humanit.",
+    "DOI": "10.1093/llc/fqz068",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          "2020",
+          12,
+          1
+        ]
+      ]
+    },
+    "page": "921–943",
+    "title": "Mining ethnicity: discourse-driven topic modelling of immigrant discourses in the USA, 1898–1920",
+    "title-short": "Mining ethnicity",
+    "type": "article-journal",
+    "volume": "35"
+  },
+  {
+    "id": "wangronghua2010",
+    "author": [
+      {
+        "literal": "王荣华"
+      }
+    ],
+    "container-title": "西北农林科技大学学报 (社会科学版)",
+    "DOI": "10.13968/j.cnki.1009-9107.2010.03.001",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          "2010"
+        ]
+      ]
+    },
+    "page": "136–140",
+    "title": "南京国民政府上层人士与“西北开发”",
+    "type": "article-journal",
+    "volume": "10"
+  },
+  {
+    "id": "wangronghua2015",
+    "author": [
+      {
+        "literal": "王荣华"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2015",
+          6,
+          1
+        ]
+      ]
+    },
+    "publisher": "中国社会科学出版社",
+    "publisher-place": "北京",
+    "title": "危机下的转机：国民政府时期的西北经济开发研究",
+    "title-short": "危机下的转机",
+    "type": "book"
+  },
+  {
+    "id": "wangzhaosheng1943",
+    "author": [
+      {
+        "literal": "汪昭聲"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1943"
+        ]
+      ]
+    },
+    "publisher": "青年出版社",
+    "publisher-place": "重慶",
+    "title": "西北建設論",
+    "type": "book"
+  },
+  {
+    "id": "wencker2025",
+    "author": [
+      {
+        "family": "Wencker",
+        "given": "Thomas"
+      },
+      {
+        "family": "Borst-Graetz",
+        "given": "Janos"
+      },
+      {
+        "family": "Niekler",
+        "given": "Andreas"
+      }
+    ],
+    "container-title": "Evaluation",
+    "DOI": "10.1177/13563890251330911",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          7
+        ]
+      ]
+    },
+    "page": "369–393",
+    "title": "Text as data for evaluation: natural language processing and large language models to generate novel insights from unstructured text data",
+    "title-short": "Text as data for evaluation",
+    "type": "article-journal",
+    "volume": "31"
+  },
+  {
+    "id": "weng2023",
+    "author": [
+      {
+        "family": "Weng",
+        "given": "Jeffrey"
+      }
+    ],
+    "container-title": "Harvard Journal of Asiatic Studies",
+    "container-title-short": "Harv. J. Asiat. Stud.",
+    "DOI": "10.1353/jas.2023.a938222",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          "2023"
+        ]
+      ]
+    },
+    "page": "333–364",
+    "title": "Stop the presses! Publishing Chinese character simplification, 1935–1936",
+    "title-short": "Stop the presses",
+    "type": "article-journal",
+    "volume": "83"
+  },
+  {
+    "id": "weston2010",
+    "author": [
+      {
+        "family": "Weston",
+        "given": "Timothy B."
+      }
+    ],
+    "container-title": "Pacific Affairs",
+    "container-title-short": "Pac. Aff.",
+    "DOI": "10.5509/2010832327",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          "2010"
+        ]
+      ]
+    },
+    "page": "327–347",
+    "title": "China, professional journalism, and liberal internationalism in the era of the First World War",
+    "type": "article-journal",
+    "volume": "83"
+  },
+  {
+    "id": "weston2023",
+    "author": [
+      {
+        "family": "Weston",
+        "given": "Sara J."
+      },
+      {
+        "family": "Shryock",
+        "given": "Ian"
+      },
+      {
+        "family": "Light",
+        "given": "Ryan"
+      },
+      {
+        "family": "Fisher",
+        "given": "Phillip A."
+      }
+    ],
+    "container-title": "Advances in Methods and Practices in Psychological Science",
+    "container-title-short": "Adv. Methods Pract. Psychol. Sci.",
+    "DOI": "10.1177/25152459231160105",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          4,
+          1
+        ]
+      ]
+    },
+    "title": "Selecting the number and labels of topics in topic modeling: a tutorial",
+    "title-short": "Selecting the number and labels of topics in topic modeling",
+    "type": "article-journal",
+    "volume": "6"
+  },
+  {
+    "id": "wilkerson2017",
+    "author": [
+      {
+        "family": "Wilkerson",
+        "given": "John"
+      },
+      {
+        "family": "Casas",
+        "given": "Andreu"
+      }
+    ],
+    "container-title": "Annual Review of Political Science",
+    "container-title-short": "Annu. Rev. Polit. Sci.",
+    "DOI": "10.1146/annurev-polisci-052615-025542",
+    "issued": {
+      "date-parts": [
+        [
+          "2017",
+          5,
+          11
+        ]
+      ]
+    },
+    "page": "529–544",
+    "title": "Large-scale computerized text analysis in political science: opportunities and challenges",
+    "title-short": "Large-scale computerized text analysis in political science",
+    "type": "article-journal",
+    "volume": "20"
+  },
+  {
+    "id": "wu2015",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Shellen Xiao"
+      }
+    ],
+    "DOI": "10.1515/9780804794732",
+    "issued": {
+      "date-parts": [
+        [
+          "2015"
+        ]
+      ]
+    },
+    "publisher": "Stanford University Press",
+    "publisher-place": "Stanford",
+    "title": "Empires of coal: fueling China’s entry into the modern world order, 1860–1920",
+    "title-short": "Empires of coal",
+    "type": "book"
+  },
+  {
+    "id": "wu2023",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Shellen Xiao"
+      }
+    ],
+    "DOI": "10.1515/9781503636859",
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          9
+        ]
+      ]
+    },
+    "publisher": "Stanford University Press",
+    "publisher-place": "Stanford",
+    "title": "Birth of the geopolitical age: global frontiers and the making of modern China",
+    "title-short": "Birth of the geopolitical age",
+    "type": "book"
+  },
+  {
+    "id": "wu2023c",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Rong"
+      }
+    ],
+    "container-title": "Modern Asian Studies",
+    "container-title-short": "Mod. Asian Stud.",
+    "DOI": "10.1017/S0026749X22000609",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          7
+        ]
+      ]
+    },
+    "page": "1355–1386",
+    "title": "The making of ‘public opinion’: media and open diplomacy in China’s strategy at Versailles and the May Fourth Movement",
+    "title-short": "The making of ‘public opinion’",
+    "type": "article-journal",
+    "volume": "57"
+  },
+  {
+    "id": "xia2024",
+    "author": [
+      {
+        "family": "Xia",
+        "given": "Shouzhi"
+      }
+    ],
+    "container-title": "The China Quarterly",
+    "container-title-short": "China Q.",
+    "DOI": "10.1017/S0305741023001650",
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          9
+        ]
+      ]
+    },
+    "page": "814–823",
+    "title": "Fandom culture as a catalyst for propaganda",
+    "type": "article-journal",
+    "volume": "259"
+  },
+  {
+    "id": "xianghaonan2018",
+    "author": [
+      {
+        "literal": "项浩男"
+      }
+    ],
+    "container-title": "近代中国",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          "2018"
+        ]
+      ]
+    },
+    "page": "264–292",
+    "title": "热潮、实践与困境：抗战前西北开发的再审视（1928–1937）",
+    "title-short": "热潮、实践与困境",
+    "type": "article-journal"
+  },
+  {
+    "id": "yandongkai2006",
+    "author": [
+      {
+        "literal": "阎东凯"
+      },
+      {
+        "literal": "张莉"
+      }
+    ],
+    "container-title": "民国档案",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          "2006"
+        ]
+      ]
+    },
+    "page": "105–112",
+    "title": "民国“开发西北”中一次未竣的移民计划——1942年至1944年的新疆移民",
+    "type": "article-journal"
+  },
+  {
+    "id": "yanghongwei2013",
+    "author": [
+      {
+        "literal": "杨红伟"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2013",
+          7
+        ]
+      ]
+    },
+    "publisher": "中国社会科学出版社",
+    "publisher-place": "北京",
+    "title": "抗战时期西北经济开发思想研究",
+    "type": "book"
+  },
+  {
+    "id": "ying2022",
+    "author": [
+      {
+        "family": "Ying",
+        "given": "Luwei"
+      },
+      {
+        "family": "Montgomery",
+        "given": "Jacob M."
+      },
+      {
+        "family": "Stewart",
+        "given": "Brandon M."
+      }
+    ],
+    "container-title": "Political Analysis",
+    "container-title-short": "Polit. Anal.",
+    "DOI": "10.1017/pan.2021.33",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          10
+        ]
+      ]
+    },
+    "page": "570–589",
+    "title": "Topics, concepts, and measurement: a crowdsourced procedure for validating topics as measures",
+    "title-short": "Topics, concepts, and measurement",
+    "type": "article-journal",
+    "volume": "30"
+  },
+  {
+    "id": "youshen1936",
+    "author": [
+      {
+        "literal": "幼申"
+      }
+    ],
+    "container-title": "路向",
+    "issue": "8",
+    "issued": {
+      "date-parts": [
+        [
+          "1936"
+        ]
+      ]
+    },
+    "page": "231–236",
+    "title": "西北之交通現况及其建設",
+    "type": "article-journal",
+    "volume": "3"
+  },
+  {
+    "id": "yutianxiu1929",
+    "author": [
+      {
+        "literal": "余天休"
+      }
+    ],
+    "container-title": "新西北",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          "1929",
+          4
+        ]
+      ]
+    },
+    "page": "7",
+    "title": "發刊詞",
+    "type": "article-journal"
+  },
+  {
+    "id": "zaagsma2023",
+    "author": [
+      {
+        "family": "Zaagsma",
+        "given": "Gerben"
+      }
+    ],
+    "container-title": "Digital Scholarship in the Humanities",
+    "container-title-short": "Digit. Scholarsh. Humanit.",
+    "DOI": "10.1093/llc/fqac050",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          6,
+          1
+        ]
+      ]
+    },
+    "page": "830–851",
+    "title": "Digital history and the politics of digitization",
+    "type": "article-journal",
+    "volume": "38"
+  },
+  {
+    "id": "zengwenwu1936",
+    "author": [
+      {
+        "literal": "曾問吾"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1936",
+          5
+        ]
+      ]
+    },
+    "publisher": "商務印書館",
+    "publisher-place": "上海",
+    "title": "中國經營西域史",
+    "type": "book"
+  },
+  {
+    "id": "zhanghenshui1934",
+    "author": [
+      {
+        "family": "張恨水",
+        "given": ""
+      }
+    ],
+    "container-title": "旅行雜誌",
+    "issue": "9",
+    "issued": {
+      "date-parts": [
+        [
+          "1934"
+        ]
+      ]
+    },
+    "page": "7–10",
+    "title": "西游小記（一）",
+    "type": "article-journal",
+    "volume": "8"
+  },
+  {
+    "id": "zhangli1989",
+    "author": [
+      {
+        "literal": "張力"
+      }
+    ],
+    "container-title": "近代史研究所集刊",
+    "DOI": "10.6353/BIMHAS.198906.0163",
+    "issue": "18",
+    "issued": {
+      "date-parts": [
+        [
+          "1989",
+          6
+        ]
+      ]
+    },
+    "page": "163–188",
+    "title": "近代國人的開發西北觀",
+    "type": "article-journal"
+  },
+  {
+    "id": "zhangrenjian1934",
+    "author": [
+      {
+        "literal": "張人鑑"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1934"
+        ]
+      ]
+    },
+    "publisher": "著者書店",
+    "publisher-place": "北平",
+    "title": "開發西北實業計劃",
+    "type": "book"
+  },
+  {
+    "id": "zhangxueqing2021",
+    "author": [
+      {
+        "literal": "张雪晴"
+      }
+    ],
+    "DOI": "10.27235/d.cnki.gnjiu.2021.001356",
+    "genre": "硕士学位论文",
+    "issued": {
+      "date-parts": [
+        [
+          "2021"
+        ]
+      ]
+    },
+    "publisher": "南京大学",
+    "publisher-place": "南京",
+    "title": "西北考察与国族想象",
+    "type": "thesis"
+  },
+  {
+    "id": "zhangyongjian2002",
+    "author": [
+      {
+        "literal": "张用建"
+      }
+    ],
+    "container-title": "四川大学学报 (哲学社会科学版)",
+    "DOI": "10.3969/j.issn.1006-0766.2002.05.019",
+    "issue": "5",
+    "issued": {
+      "date-parts": [
+        [
+          "2002"
+        ]
+      ]
+    },
+    "page": "121–128",
+    "title": "抗战前十年国民政府开发西北的政策取向",
+    "type": "article-journal"
+  },
+  {
+    "id": "zhao2004a",
+    "author": [
+      {
+        "family": "Zhao",
+        "given": "Suisheng"
+      }
+    ],
+    "DOI": "10.1515/9781503624498",
+    "issued": {
+      "date-parts": [
+        [
+          "2004"
+        ]
+      ]
+    },
+    "publisher": "Stanford University Press",
+    "publisher-place": "Stanford",
+    "title": "A nation-state by construction: dynamics of modern Chinese nationalism",
+    "title-short": "A nation-state by construction",
+    "type": "book"
+  },
+  {
+    "id": "zhao2025c",
+    "author": [
+      {
+        "family": "Zhao",
+        "given": "Xuduo"
+      }
+    ],
+    "container-title": "Labor History",
+    "container-title-short": "Labor Hist.",
+    "DOI": "10.1080/0023656X.2024.2383968",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          5,
+          4
+        ]
+      ]
+    },
+    "page": "417–429",
+    "title": "Running a mainstream revolutionary newspaper: <i>Guangdong Qunbao</i> and socialist propaganda in 1920s South China",
+    "title-short": "Running a mainstream revolutionary newspaper",
+    "type": "article-journal",
+    "volume": "66"
+  },
+  {
+    "id": "zhaojianguo2008",
+    "author": [
+      {
+        "literal": "赵建国"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          7
+        ]
+      ]
+    },
+    "publisher": "生活·读书·新知三联书店",
+    "publisher-place": "北京",
+    "title": "分解与重构：清季民初的报界团体",
+    "title-short": "分解与重构",
+    "type": "book"
+  },
+  {
+    "id": "zhong2019",
+    "author": [
+      {
+        "family": "Zhong",
+        "given": "Yurou"
+      }
+    ],
+    "DOI": "10.7312/zhon19262",
+    "issued": {
+      "date-parts": [
+        [
+          "2019"
+        ]
+      ]
+    },
+    "publisher": "Columbia University Press",
+    "publisher-place": "New York",
+    "title": "Chinese grammatology: script revolution and literary modernity, 1916–1958",
+    "title-short": "Chinese grammatology",
+    "type": "book"
+  },
+  {
+    "id": "zhou2006",
+    "author": [
+      {
+        "family": "Zhou",
+        "given": "Yongming"
+      }
+    ],
+    "DOI": "10.1515/9780804767583",
+    "issued": {
+      "date-parts": [
+        [
+          "2006"
+        ]
+      ]
+    },
+    "publisher": "Stanford University Press",
+    "publisher-place": "Stanford",
+    "title": "Historicizing online politics: telegraphy, the internet, and political participation in China",
+    "title-short": "Historicizing online politics",
+    "type": "book"
+  },
+  {
+    "id": "zongyumei2003",
+    "author": [
+      {
+        "literal": "宗玉梅"
+      }
+    ],
+    "container-title": "史学月刊",
+    "DOI": "10.3969/j.issn.0583-0214.2003.05.008",
+    "issue": "5",
+    "issued": {
+      "date-parts": [
+        [
+          "2003"
+        ]
+      ]
+    },
+    "page": "54–58",
+    "title": "20世纪30年代报刊媒介与西北开发",
+    "type": "article-journal"
+  }
+]

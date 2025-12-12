@@ -1,0 +1,20 @@
+# Ethical approval {.unnumbered}
+
+This article does not contain any studies with human participants performed by any of the authors.
+
+# Informed consent {.unnumbered}
+
+This article does not contain any studies with human participants performed by any of the authors.
+
+# Competing interests {.unnumbered}
+
+The author declares no competing interests.
+
+# Funding statement {.unnumbered}
+
+This work has received no external funding.
+
+# Data availability {.unnumbered}
+
+Data and analysis are available at: <https://github.com/ghuserone/develop-northwest>.
+The repository includes shareable code and the processed corpus used for analysis for peer review and editorial verification; the underlying CNBKSY and *Shenbao* source scans are subject to database licensing and cannot be redistributed.

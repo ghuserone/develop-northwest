@@ -1,0 +1,823 @@
+[
+  {
+    "container-title": "Bianjiang",
+    "id": "bianjiang1936",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          1936
+        ]
+      ]
+    },
+    "original-title": "發刊詞",
+    "page": "1-2",
+    "title": "Fakanci",
+    "type": "article-journal",
+    "volume": "1"
+  },
+  {
+    "author": [
+      {
+        "family": "Cheng",
+        "given": "Lin"
+      },
+      {
+        "family": "Wang",
+        "given": "Fang"
+      },
+      {
+        "family": "Zhang",
+        "given": "Wei"
+      }
+    ],
+    "id": "chenglin2007",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "original-title": "中国近代开发西部的思想与政策研究",
+    "publisher": "Shanghai renmin chubanshe",
+    "publisher-place": "Shanghai",
+    "title": "Zhongguo jindai kaifa xibu de sixiang yu zhengce yanjiu",
+    "type": "book"
+  },
+  {
+    "container-title": "Dagongbao",
+    "id": "dagongbao1932",
+    "issued": {
+      "date-parts": [
+        [
+          1932,
+          4,
+          26
+        ]
+      ]
+    },
+    "original-title": "論西北建設",
+    "page": "2",
+    "title": "Lun Xibei jianshe",
+    "type": "article-newspaper"
+  },
+  {
+    "editor": [
+      {
+        "family": "Dong",
+        "given": "Zhaoxiang"
+      },
+      {
+        "family": "Man",
+        "given": "Daren"
+      },
+      {
+        "family": "Wei",
+        "given": "Shien"
+      },
+      {
+        "family": "Guo",
+        "given": "Zhiyi"
+      }
+    ],
+    "id": "dongzhaoxiang1998",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "original-title": "西北开发史料选辑（1930–1947）",
+    "publisher": "Jingji keji chubanshe",
+    "publisher-place": "Beijing",
+    "title": "Xibei kaifa shiliao xuanji (1930–1947)",
+    "type": "book"
+  },
+  {
+    "author": [
+      {
+        "family": "Hu",
+        "given": "Jun"
+      }
+    ],
+    "id": "hujun2020",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "original-title": "20世纪三四十年代西北开发中的高等教育问题",
+    "publisher": "Zhongguo shehuikexue chubanshe",
+    "publisher-place": "Beijing",
+    "title": "20 shiji sanshi niandai Xibei kaifa zhongde gaodeng jiaoyu wenti",
+    "type": "book"
+  },
+  {
+    "author": [
+      {
+        "family": "Hu",
+        "given": "Sizhen"
+      }
+    ],
+    "container-title": "Xibei minzu daxue xuebao (zhexue shehuikexue ban)",
+    "id": "husizhen1985",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          1985
+        ]
+      ]
+    },
+    "original-title": "西北学刍议",
+    "page": "26-34, 25",
+    "title": "Xibeixue chuyi",
+    "type": "article-journal"
+  },
+  {
+    "DOI": "10.3969/j.issn.1009-2447.2002.02.003",
+    "author": [
+      {
+        "family": "Jia",
+        "given": "Xiaohui"
+      },
+      {
+        "family": "Hua",
+        "given": "Daoyun"
+      }
+    ],
+    "container-title": "Xibei gongye daxue xuebao (shehuikexue ban)",
+    "id": "jiaxiaohui2002",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "original-title": "《大公报》与20世纪30年代西北开发",
+    "page": "7-13",
+    "title": "<i>Dagongbao</i> yu 1930 niandai de Xibei kaifa",
+    "type": "article-journal"
+  },
+  {
+    "container-title": "Kaifa Xibei",
+    "id": "kaifaxibei1934",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          1934
+        ]
+      ]
+    },
+    "original-title": "創刊詞",
+    "page": "1-3",
+    "title": "Chuangkanci",
+    "type": "article-journal",
+    "volume": "1"
+  },
+  {
+    "author": [
+      {
+        "family": "Piao",
+        "given": "Ya"
+      }
+    ],
+    "container-title": "Chulu xunkan",
+    "id": "piaoya1932",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          1932
+        ]
+      ]
+    },
+    "original-title": "西北開發運動的新展開",
+    "page": "6-9",
+    "title": "Xibei kaifa yundong de xin zhankai",
+    "type": "article-journal",
+    "volume": "1"
+  },
+  {
+    "DOI": "10.13783/j.cnki.cn41-1275/g4.2023.03.011",
+    "author": [
+      {
+        "family": "Shang",
+        "given": "Jifang"
+      },
+      {
+        "family": "Ding",
+        "given": "Xiaodong"
+      }
+    ],
+    "container-title": "Zhongzhou daxue xuebao",
+    "id": "shangjifang2023",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "original-title": "西北国际通道的开辟与中华民族共同体意识的熔铸——以抗战时期新疆民众筑路运动为中心",
+    "page": "68-76",
+    "title": "Xibei guojie tongdao de kapi yu zhonghuaminzu gongtongti yishi de rongzhu: Yi Xinjiang minzhong zuliu yundong wei zhongxin",
+    "title-short": "Xibei guojie tongdao de kapi yu zhonghuaminzu gongtongti yishi de rongzhu",
+    "type": "article-journal",
+    "volume": "40"
+  },
+  {
+    "DOI": "10.6253/ntuhistory.2006.37.03",
+    "author": [
+      {
+        "family": "Shen",
+        "given": "Songqiao"
+      }
+    ],
+    "container-title": "Taida lishi xuebao",
+    "id": "shensongqiao2006",
+    "issue": "37",
+    "issued": {
+      "date-parts": [
+        [
+          2006,
+          6
+        ]
+      ]
+    },
+    "original-title": "江山如此多嬌——1930年代的西北旅行書寫與國族想像",
+    "page": "145-216",
+    "title": "Jiangshan ruci duojiao: 1930 niandai de Xibei lüxing shuxie yu guozu xiangxiang",
+    "title-short": "Jiangshan ruci duojiao",
+    "type": "article-journal"
+  },
+  {
+    "DOI": "10.3785/j.issn.1008-942X.2007.05.015",
+    "author": [
+      {
+        "family": "Shen",
+        "given": "Xiaoyun"
+      }
+    ],
+    "container-title": "Zhejiang daxue xuebao (renwen shehuikexue ban)",
+    "id": "shenxiaoyun2007",
+    "issue": "5",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "original-title": "抗日战争时期国民政府的西北开发",
+    "page": "104-113",
+    "title": "Kangri zhanzheng shiqi guominzhengfu de Xibei kaifa",
+    "type": "article-journal",
+    "volume": "37"
+  },
+  {
+    "DOI": "10.19503/j.cnki.1000-2529.2019.02.012",
+    "author": [
+      {
+        "family": "Nian",
+        "given": "Ying"
+      },
+      {
+        "family": "Lin",
+        "given": "Tie"
+      }
+    ],
+    "container-title": "Hunan shifan daxue shehuikexue xuebao",
+    "id": "nianying2019",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "original-title": "20世纪30年代西北游记中的空间建构与政治认同",
+    "page": "96-101",
+    "title": "20 shiji 30 niandai Xibei youji zhong de kongjian jiangou yu zhengzhi rentong",
+    "type": "article-journal",
+    "volume": "48"
+  },
+  {
+    "editor": [
+      {
+        "family": "Tian",
+        "given": "Shu"
+      }
+    ],
+    "id": "tianshu2007",
+    "issued": {
+      "date-parts": [
+        [
+          2007,
+          3
+        ]
+      ]
+    },
+    "original-title": "西北开发史研究",
+    "publisher": "Zhongguo shehuikexue chubanshe",
+    "publisher-place": "Beijing",
+    "title": "Xibei kaifa shi yanjiu",
+    "type": "book"
+  },
+  {
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Ronghua"
+      }
+    ],
+    "id": "wangronghua2015",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "original-title": "危机下的转机：国民政府时期的西北经济开发研究",
+    "publisher": "Zhongguo shehuikexue chubanshe",
+    "publisher-place": "Beijing",
+    "title": "Weiji xiade zhuanji: Guominzhengfu shiqi de Xibei jingji kaifa yanjiu",
+    "title-short": "Weiji xiade zhuanji",
+    "type": "book"
+  },
+  {
+    "DOI": "10.13968/j.cnki.1009-9107.2010.03.001",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Ronghua"
+      }
+    ],
+    "container-title": "Xibei nonglin keji daxue xuebao (shehuikexue ban)",
+    "id": "wangronghua2010",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "original-title": "南京国民政府上层人士与“西北开发”",
+    "page": "136-140",
+    "title": "Nanjing guominzhengfu shangceng renshi yu “Xibei kaifa”",
+    "type": "article-journal",
+    "volume": "10"
+  },
+  {
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Zhaosheng"
+      }
+    ],
+    "id": "wangzhaosheng1943",
+    "issued": {
+      "date-parts": [
+        [
+          1943
+        ]
+      ]
+    },
+    "original-title": "西北建設論",
+    "publisher": "Qingnian chubanshe",
+    "publisher-place": "Chongqing",
+    "title": "Xibei jianshe lun",
+    "type": "book"
+  },
+  {
+    "author": [
+      {
+        "family": "You",
+        "given": "Shen"
+      }
+    ],
+    "container-title": "Luxiang",
+    "id": "youshen1936",
+    "issue": "8",
+    "issued": {
+      "date-parts": [
+        [
+          1936
+        ]
+      ]
+    },
+    "original-title": "西北之交通現况及其建設",
+    "page": "231-236",
+    "title": "Xibei zhi jiaotong xiankuang jiqi jianshe",
+    "type": "article-journal",
+    "volume": "3"
+  },
+  {
+    "author": [
+      {
+        "family": "Yan",
+        "given": "Dongkai"
+      },
+      {
+        "family": "Zhang",
+        "given": "Li"
+      }
+    ],
+    "container-title": "Minguo dangan",
+    "id": "yandongkai2006",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "original-title": "民国“开发西北”中一次未竣的移民计划——1942年至1944年的新疆移民",
+    "page": "105-112",
+    "title": "Minguo “kaifa Xibei” zhong yici weijun de yimin jihua: 1942 nian zhi 1944 nian de Xinjiang yimin",
+    "title-short": "Minguo “kaifa Xibei” zhong yici weijun de yimin jihua",
+    "type": "article-journal"
+  },
+  {
+    "author": [
+      {
+        "family": "Yu",
+        "given": "Tianxiu"
+      }
+    ],
+    "container-title": "Xin Xibei",
+    "id": "yutianxiu1929",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          1929,
+          4
+        ]
+      ]
+    },
+    "original-title": "發刊詞",
+    "page": "7",
+    "title": "Fakanci",
+    "type": "article-journal"
+  },
+  {
+    "DOI": "10.6353/BIMHAS.198906.0163",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Li"
+      }
+    ],
+    "container-title": "Jindaishi yanjiusuo jikan",
+    "id": "zhangli1989",
+    "issue": "18",
+    "issued": {
+      "date-parts": [
+        [
+          1989,
+          6
+        ]
+      ]
+    },
+    "original-title": "近代國人的開發西北觀",
+    "page": "163-188",
+    "title": "Jindai guoren de kaifa Xibei guan",
+    "type": "article-journal"
+  },
+  {
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Renjian"
+      }
+    ],
+    "id": "zhangrenjian1934",
+    "issued": {
+      "date-parts": [
+        [
+          1934
+        ]
+      ]
+    },
+    "original-title": "開發西北實業計劃",
+    "publisher": "Zhuzhe shudian",
+    "publisher-place": "Beiping",
+    "title": "Kaifa Xibei shiye jihua",
+    "type": "book"
+  },
+  {
+    "DOI": "10.27235/d.cnki.gnjiu.2021.001356",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Xueqing"
+      }
+    ],
+    "genre": "Master’s thesis",
+    "id": "zhangxueqing2021",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "original-title": "西北考察与国族想象",
+    "publisher": "Nanjing daxue",
+    "publisher-place": "Nanjing",
+    "title": "Xibei kaocha yu guozu xiangxiang",
+    "type": "thesis"
+  },
+  {
+    "DOI": "10.3969/j.issn.1006-0766.2002.05.019",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Yongjian"
+      }
+    ],
+    "container-title": "Sichuan daxue xuebao (zhexue shehuikexue ban)",
+    "id": "zhangyongjian2002",
+    "issue": "5",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "original-title": "抗战前十年国民政府开发西北的政策取向",
+    "page": "121-128",
+    "title": "Kangzhan qianshinian guominzhengfu kaifa Xibei de zhengce quxiang",
+    "type": "article-journal"
+  },
+  {
+    "author": [
+      {
+        "family": "Zhao",
+        "given": "Jianguo"
+      }
+    ],
+    "id": "zhaojianguo2008",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "original-title": "分解与重构：清季民初的报界团体",
+    "publisher": "Shenghuo, dushu, xinzhi sanlian shudian",
+    "publisher-place": "Beijing",
+    "title": "Fenjie yu chonggou: Qingji minchu de baojie tuanti",
+    "title-short": "Fenjie yu chonggou",
+    "type": "book"
+  },
+  {
+    "DOI": "10.3969/j.issn.0583-0214.2003.05.008",
+    "author": [
+      {
+        "family": "Zong",
+        "given": "Yumei"
+      }
+    ],
+    "container-title": "Shixue yuekan",
+    "id": "zongyumei2003",
+    "issue": "5",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "original-title": "20世纪30年代报刊媒介与西北开发",
+    "page": "54-58",
+    "title": "20 shiji 30 niandai baokan meijie yu Xibei kaifa",
+    "type": "article-journal"
+  },
+  {
+    "author": [
+      {
+        "family": "Ge",
+        "given": "Zhaoguang"
+      }
+    ],
+    "id": "gezhaoguang2011",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "original-title": "宅兹中国：重建有关「中国」的历史论述",
+    "publisher": "Zhonghua shuju",
+    "publisher-place": "Beijing",
+    "title": "Zhai zi Zhongguo: Chongjian youguan “Zhongguo” de lishi lunshu",
+    "title-short": "Zhai zi Zhongguo",
+    "type": "book"
+  },
+  {
+    "author": [
+      {
+        "family": "Jiang",
+        "given": "Jingguo"
+      }
+    ],
+    "id": "jiangjingguo2001",
+    "issued": {
+      "date-parts": [
+        [
+          2001,
+          1
+        ]
+      ]
+    },
+    "original-title": "伟大的西北",
+    "publisher": "Ningxia renmin chubanshe",
+    "publisher-place": "Yinchuan",
+    "title": "Weida de Xibei",
+    "type": "book"
+  },
+  {
+    "author": [
+      {
+        "family": "Liu",
+        "given": "Xiaoyuan"
+      }
+    ],
+    "container-title": "Zhongguo dangdaishi yanjiu (san)",
+    "editor": [
+      {
+        "family": "Han",
+        "given": "Gang"
+      }
+    ],
+    "id": "liuxiaoyuan2011",
+    "issued": {
+      "date-parts": [
+        [
+          2011,
+          8
+        ]
+      ]
+    },
+    "original-title": "边疆中国和1949年",
+    "page": "117-136",
+    "publisher": "Jiuzhou chubanshe",
+    "publisher-place": "Beijing",
+    "title": "Bianjiang Zhongguo he 1949 nian",
+    "type": "chapter"
+  },
+  {
+    "author": [
+      {
+        "family": "Ni",
+        "given": "Xiying"
+      }
+    ],
+    "id": "nixiying1936",
+    "issued": {
+      "date-parts": [
+        [
+          1936
+        ]
+      ]
+    },
+    "original-title": "西京",
+    "publisher": "Zhonghua shuju",
+    "publisher-place": "Shanghai",
+    "title": "Xijing",
+    "type": "book"
+  },
+  {
+    "editor": [
+      {
+        "family": "Qinggaozong"
+      }
+    ],
+    "id": "qinggaozong1935",
+    "issued": {
+      "date-parts": [
+        [
+          1935,
+          9
+        ]
+      ]
+    },
+    "original-date": {
+      "date-parts": [
+        [
+          1787
+        ]
+      ]
+    },
+    "original-title": "清朝通典",
+    "publisher": "Shangwu yinshuguan",
+    "publisher-place": "Shanghai",
+    "title": "Qingchao tongdian",
+    "type": "book"
+  },
+  {
+    "author": [
+      {
+        "family": "Xiang",
+        "given": "Haonan"
+      }
+    ],
+    "container-title": "Jindai Zhongguo",
+    "id": "xianghaonan2018",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "original-title": "热潮、实践与困境：抗战前西北开发的再审视（1928–1937）",
+    "page": "264-292",
+    "title": "Rechao, shijian yu kunjing: Kangzhan qian Xibei kaifa de zai shenshi (1928–1937)",
+    "title-short": "Rechao, shijian yu kunjing",
+    "type": "article-journal"
+  },
+  {
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Henshui"
+      }
+    ],
+    "container-title": "Lüxing zazhi",
+    "id": "zhanghenshui1934",
+    "issue": "9",
+    "issued": {
+      "date-parts": [
+        [
+          1934
+        ]
+      ]
+    },
+    "original-title": "西游小記（一）",
+    "page": "7-10",
+    "title": "Xiyou xiaoji (yi)",
+    "type": "article-journal",
+    "volume": "8"
+  },
+  {
+    "author": [
+      {
+        "family": "Zeng",
+        "given": "Wenwu"
+      }
+    ],
+    "id": "zengwenwu1936",
+    "issued": {
+      "date-parts": [
+        [
+          1936
+        ]
+      ]
+    },
+    "original-title": "中國經營西域史",
+    "publisher": "Shangwu yinshuguan",
+    "publisher-place": "Shanghai",
+    "title": "Zhongguo jingying Xiyu shi",
+    "type": "book"
+  },
+  {
+    "id": "yanghongwei2013",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "Hongwei"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "original-title": "抗战时期西北经济开发思想研究",
+    "publisher": "Zhongguo shehuikexue chubanshe",
+    "publisher-place": "Beijing",
+    "title": "Kangzhan shiqi Xibei jingji kaifa sixiang yanjiu",
+    "type": "book"
+  }
+]

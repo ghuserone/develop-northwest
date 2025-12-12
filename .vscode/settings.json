@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "[0-9]*.md": "quarto",
+        "*.latex": "latex",
+        "*.openxml": "xml"
+    }
+}
